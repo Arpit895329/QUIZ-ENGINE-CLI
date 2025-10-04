@@ -1,0 +1,35 @@
+What is the capital of France?
+London
+Paris
+Berlin
+Rome
+Paris
+---
+Which planet is known as the Red Planet?
+Earth
+Mars
+Jupiter
+Venus
+Mars
+---
+What is the chemical symbol for water?
+O2
+H2O
+CO2
+NaCl
+H2O
+---
+Who wrote 'Hamlet'?
+Charles Dickens
+William Shakespeare
+Leo Tolstoy
+Mark Twain
+William Shakespeare
+---
+What is the largest ocean on Earth?
+Atlantic
+Indian
+Arctic
+Pacific
+Pacific
+---

@@ -1,0 +1,5 @@
+score: 2
+questions_answered: 4
+consecutive_wrong: 0
+blank_used: True
+question_indices: 4,0,1,2,3
